@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS monitors (
+    id SERIAL PRIMARY KEY,
+    url TEXT NOT NULL,
+    status TEXT NOT NULL,
+    latency_ms INT NOT NULL,
+    checked_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
